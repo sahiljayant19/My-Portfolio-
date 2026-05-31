@@ -45,7 +45,6 @@ Passionate about building scalable web applications, exploring modern technologi
 * Git & GitHub
 * Postman
 * Render
-* Aiven
 * MongoDB Atlas
 * Vercel
 * VS Code
